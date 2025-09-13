@@ -1,0 +1,72 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+  font-family: goles;
+  src: url(../font/IRANSansWeb-Light.eot);
+  src: url(../font/IRANSansWeb-Light.ttf);
+  src: url(../font/IRANSansWeb-Light.woff);
+  src: url(../font/IRANSansWeb-Light.woff2);
+}
+
+@layer components {
+  html {
+    scroll-behavior: smooth;
+  }
+  .body {
+    scroll-behavior: smooth !important;
+  }
+  .font_family {
+    font-family: goles;
+  }
+
+  .main {
+    width: 100%;
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: center;
+  }
+
+  .header {
+    width: 100%;
+    background-color: #292929;
+    box-sizing: border-box;
+  }
+  .wraper {
+    max-width: 1600px;
+    width: 100%;
+  }
+  .nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  .nav_item {
+    text-decoration: none;
+    color: #9da1ac;
+    font-size: 14px;
+    font-family: goles;
+    padding: 13px 20px;
+    box-sizing: border-box;
+    transition: all;
+    transition-duration: 300ms;
+    &:hover {
+      color: white;
+    }
+  }
+  .line {
+    width: 2px;
+    height: 30px;
+    background-color: #4d4d52;
+  }
+  .paralax {
+    background-image: url(../image/paralax.png);
+    background-position: center;
+    background-repeat: repeat-y;
+    background-attachment: fixed;
+  }
+  .left_pic {
+    left: calc(50% - 200px);
+  }
+}
